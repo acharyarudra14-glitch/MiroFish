@@ -1,4 +1,4 @@
-<div align="center">
+<div align="Left">
 
 <img src="./static/image/MiroFish_logo_compressed.jpeg" alt="MiroFish Logo" width="75%"/>
 
